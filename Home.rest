@@ -1,0 +1,24 @@
+Welcome to the foodtruckfinder wiki!
+
+Here's the list of MVP items we discussed for the demo in December!
+
+MVP:
+- list of food trucks
+	- description
+	- category
+	- name
+	- location
+	- hours
+- page to upload new trucks
+- feature to remove trucks
+- maps window
+- some sort of database to store truck data
+- cool logo
+- About/splash page
+
+Other Ideas for later:
+- default "trucks" for content
+- file upload for menu
+- sort by date, location
+- contact info for trucks
+- account data and security
